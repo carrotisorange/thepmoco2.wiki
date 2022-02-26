@@ -1,1 +1,1 @@
-Welcome to the thepmoco2 wiki!
+The PMO Co. is a platform designed for property managers to simplify their job.
